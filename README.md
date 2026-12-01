@@ -56,7 +56,7 @@ Then add `StoryFormatDetector` to your target's dependencies:
 ```swift
 .target(
     name: "YourTarget",
-    dependencies: ["StoryFormatDetector"]
+    dependencies: [.product(name: "StoryFormatDetector", package: "story-format-detector")]
 )
 ```
 
