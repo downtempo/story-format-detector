@@ -113,8 +113,8 @@ do {
 
 ## Requirements
 
-- Swift 5.9+
-- iOS 13+ / macOS 10.15+ / visionOS 1+
+- Swift 6.4+
+- iOS 26+ / macOS 26+ / visionOS 26+
 
 ## Author
 

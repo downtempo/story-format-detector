@@ -1,4 +1,4 @@
-// swift-tools-version: 5.9
+// swift-tools-version: 6.4
 // Package.swift
 // Swift package manifest for StoryFormatDetector.
 //
@@ -9,7 +9,7 @@ import PackageDescription
 
 let package = Package(
     name: "StoryFormatDetector",
-    platforms: [.iOS(.v13), .macOS(.v10_15), .visionOS(.v1)],
+    platforms: [.iOS(.v26), .macOS(.v26), .visionOS(.v26)],
     products: [
         .library(name: "StoryFormatDetector", targets: ["StoryFormatDetector"]),
     ],
