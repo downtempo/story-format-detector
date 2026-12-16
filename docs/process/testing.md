@@ -27,6 +27,18 @@ xcodebuild -scheme StoryFormatDetector -destination 'generic/platform=iOS Simula
 xcodebuild -scheme StoryFormatDetector -destination 'generic/platform=visionOS Simulator' -skipPackagePluginValidation -skipMacroValidation build
 ```
 
+CI runs on Linux only, so neither the arm64 nor the x86_64 macOS slice is
+CI-checked. Check both locally before changing the macOS deployment target or
+architecture settings:
+
+```bash
+swift build --arch arm64 --arch x86_64 --build-tests
+```
+
+`lipo -archs` on the test bundle binary should report `x86_64 arm64`, and
+`vtool -arch x86_64 -show-build` on it should report a `minos` of 26 or lower,
+because macOS 26 is the last release that runs on Intel Macs.
+
 ## Test Ownership
 
 Tests in this package should cover shared detection behavior:

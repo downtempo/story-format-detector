@@ -16,11 +16,12 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    container: swift:6.0-jammy
+    # swift 6.4.3-jammy (OCI index; linux/amd64 and linux/arm64)
+    container: swift@sha256:a76121ceda0315af40b7c15e71a8447248a318787b0d8b41b212a2812279542f
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Build
         run: swift build
       - name: Test

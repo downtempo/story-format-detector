@@ -116,6 +116,16 @@ do {
 - Swift 6.4+
 - iOS 26+ / macOS 26+ / visionOS 26+
 
+### Architectures
+
+Apple silicon (arm64) and Intel (x86_64) Macs are both supported. Keep the
+macOS deployment target at 26 or lower: macOS Tahoe 26 is the last release to
+support Intel Macs ([macOS Tahoe 26.4 release notes](https://developer.apple.com/documentation/macos-release-notes/macos-26_4-release-notes)),
+and Xcode 27 drops x86_64 from `ARCHS_STANDARD` when `MACOSX_DEPLOYMENT_TARGET`
+is 27.0 or later ([Xcode 27 release notes](https://developer.apple.com/documentation/xcode-release-notes/xcode-27-release-notes)).
+CI currently runs on Linux only, so neither macOS slice is CI-checked yet. Check
+both locally with `swift build --arch arm64 --arch x86_64 --build-tests`.
+
 ## Author
 
 [Andy Volk](https://andyvolk.com)
