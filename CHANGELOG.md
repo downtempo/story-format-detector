@@ -7,6 +7,14 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Changed
+
+- Breaking: raised the minimum platforms to iOS 26, macOS 26, and visionOS 26
+  (from iOS 13, macOS 10.15, and visionOS 1), matching Foyer's deployment
+  floor. Raised `swift-tools-version` to 6.4 (from 5.9), which also moves the
+  package to the Swift 6 language mode. Building now needs a Swift 6.4 or newer
+  toolchain.
+
 ## [1.0.2] - 2026-04-24
 
 ### Fixed
