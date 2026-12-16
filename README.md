@@ -47,7 +47,7 @@ packages, keeping authoring formats distinct from compiled web releases.
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/downtempo/story-format-detector.git", from: "1.0.2"),
+    .package(url: "https://github.com/downtempo/story-format-detector.git", from: "2.0.0"),
 ]
 ```
 
