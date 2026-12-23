@@ -13,6 +13,10 @@ architecture documentation.
 5. Read `docs/process/consumer-adoption.md` before changing consumer-visible
    behavior or preparing a release.
 
+For owner-directed sessions, follow **Private project tracking** in the owner's
+personal guidance at intake, on status changes and before handoff.
+Track package work separately from consumer adoption.
+
 Load only the documentation relevant to the active task. Keep normative rules
 in those public files rather than expanding this pointer.
 
