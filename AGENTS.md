@@ -9,17 +9,9 @@ architecture documentation.
    public API, or verification.
 3. Use `docs/DOCMAP.yaml` to route documentation updates.
 4. Read `docs/architecture/detection-policy.md` for detection-policy changes and
-   `docs/process/testing.md` for test changes.
+   `docs/process/testing.md` before changing tests or CI.
 5. Read `docs/process/consumer-adoption.md` before changing consumer-visible
    behavior or preparing a release.
 
 Load only the documentation relevant to the active task. Keep normative rules
 in those public files rather than expanding this pointer.
-
-## CI Lane Split
-
-Routine package verification runs on Linux while this Foundation-only package
-remains portable. The former manual hosted-Mac job is retired. Apple-native
-readiness is deferred until useful release or platform-specific work has a
-qualified isolated route. Read `docs/process/testing.md` before changing this
-boundary or CI concurrency.
